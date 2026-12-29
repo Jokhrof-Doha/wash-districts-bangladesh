@@ -12,7 +12,7 @@ B.S. project in Applied Statistics, Institute of Statistical Research and Traini
 
 ## Findings
 
-- Two groups describe the districts well. The Gap statistic with the 1-SE rule supports k = 2.
+- Two groups describe the districts well. Among solutions with two or more clusters, the Gap statistic with the 1-SE rule selects k = 2. If a single cluster is allowed, the rule prefers k = 1, so the split is a modelling choice, as the report explains in its limitations.
 - With fuzzy C-means and a 0.10 threshold, 28 districts are vulnerable, 33 are relatively secure, and 3 are transitional: Narayanganj, Rajshahi and Shariatpur.
 - K-means and fuzzy C-means agree closely. Ward's method agrees less.
 
